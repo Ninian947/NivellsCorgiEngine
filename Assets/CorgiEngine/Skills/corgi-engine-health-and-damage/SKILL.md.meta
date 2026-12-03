@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 3149f9edb75f6564f91de9497f3bcf07
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 26617
+  packageName: Corgi Engine - 2D + 2.5D Platformer
+  packageVersion: 10.2
+  assetPath: Assets/CorgiEngine/Skills/corgi-engine-health-and-damage/SKILL.md
+  uploadId: 1057622

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: a7b3c3210adf64d46afb27da15a217e8
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 26617
+  packageName: Corgi Engine - 2D + 2.5D Platformer
+  packageVersion: 10.2
+  assetPath: Assets/CorgiEngine/Skills/corgi-engine-level-elements/SKILL.md
+  uploadId: 1057622

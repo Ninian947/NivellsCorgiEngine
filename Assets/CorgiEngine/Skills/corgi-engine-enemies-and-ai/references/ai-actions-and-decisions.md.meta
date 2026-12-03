@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 91d2542af8555c644942ad097d2f5dc0
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 26617
+  packageName: Corgi Engine - 2D + 2.5D Platformer
+  packageVersion: 10.2
+  assetPath: Assets/CorgiEngine/Skills/corgi-engine-enemies-and-ai/references/ai-actions-and-decisions.md
+  uploadId: 1057622

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 326f25e82b4013646a4492426b8ec57f
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 26617
+  packageName: Corgi Engine - 2D + 2.5D Platformer
+  packageVersion: 10.2
+  assetPath: Assets/CorgiEngine/Skills/corgi-engine-character-abilities/references/abilities-list.md
+  uploadId: 1057622
